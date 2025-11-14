@@ -1,0 +1,90 @@
+body{
+    background-color: #272b30;
+    font-family: Comfortaa, cursive;
+}
+.header{
+    background-image: url(assests/images/wraper.png);
+    background-size: cover;
+    background-position: center;
+    height: 30vh;
+}
+nav{
+    background-color: rgb(58, 73, 123);
+    margin-top: -30px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.6);
+}
+nav img{
+    width: 40px;
+}
+nav a{
+    color: white !important;
+    transition: 0.4s !important;
+    font-size: 12px !important;
+}
+nav a.active,
+nav a:hover{
+    color: rgb(0, 153, 204) !important;
+}
+.row{
+    align-items: stretch;
+}
+.games{
+    transition: 0.8s;
+}
+.inner{
+    position: relative;
+    flex-direction: column;
+    flex: 1;
+}
+.inner-content{
+    flex: 1;
+}
+.game-pfp{
+    background-size: cover;
+    background-position: center;
+    height: 150px;
+    position: relative;
+    filter: grayscale(65%);
+    transition: 1s;
+}
+.layer{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.1);
+    transition: 1s;
+}
+.games:hover .layer,
+.btn:hover .layer{
+    background-color: transparent;
+}
+.games:hover .game-pfp,
+.games:hover .btn{
+    filter: grayscale(0%);
+}
+.games:hover{
+    scale: 1.05;
+    cursor: pointer;
+}
+.btn{
+    position: relative;
+    filter: grayscale(80%);
+    transition: 1s;
+}
+.desc{
+    line-height: 1.5em;          
+    max-height: 3em;            
+    overflow: hidden;    
+    color: gray;
+}
+.title{
+    font-size: 14px !important;
+    text-align: left;
+}
+.footer{
+    position: relative;   
+}
+.badge{
+    height: 20px;
+    width: auto;
+    background-color: #32383e;
+}

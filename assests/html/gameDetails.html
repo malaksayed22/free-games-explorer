@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assests/bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="spinner.css">
+    <link rel="stylesheet" href="gameDetails.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header d-flex justify-content-between mt-4">
+            <h1 class="text-light h3">Details Game</h1>
+            <button class="btn-close btn-close-white" id="btnClose"></button>
+        </div>       
+        <!-- Full-page loader overlay (hidden by default) -->
+        <div class="loader-overlay" style="display: none;">
+            <span class="loader"></span>
+        </div>
+        <div class="row mt-4">
+            <div class="col-4">
+                <div class="game-pfp"></div>
+            </div>
+            <div class="col-8">
+                <h3 class="game-title text-light"> Title:</h3>
+                <p class="text-light">Category: <span class="badge category text-dark"></span></p>
+                <p class="text-light">Platform: <span class="badge platform text-dark"></span></p>
+                <p class="text-light">Status: <span class="badge status text-dark"></span></p>
+                <p class="long-desc text-light"></p>
+                <button type="button" class="btn btn-outline-warning text-light">Show Game</button>
+            </div>
+        </div>
+    </div>
+    <script src="gameDetails.js"></script>
+</body>
+</html>
